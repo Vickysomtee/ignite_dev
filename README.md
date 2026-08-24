@@ -35,7 +35,7 @@ Move into the terraform directory to deploy the express app together with the ku
 
 ```
 
-Now the pods and services should be deployed and succesfully running. I created a namespace called 'Prometheus so the kube-prometheus-stack can run a different cluster.
+Now the podss and servicess should be deployed and succesfully running. I created a namespace called 'Prometheus so the kube-prometheus-stack can run a different cluster.
 
 ### Access the pods in the browser.
 
